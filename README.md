@@ -2,7 +2,7 @@
 
 在浏览器里制作《明日方舟：终末地》主题贴纸。支持图层排版、材质检视与印刷 PDF 导出，可离线使用。
 
-**[下载最新版离线包](https://github.com/SpectMercyRE/Endfield-stickers/releases/latest/download/Endfield-stickers.zip)** · [版本记录](https://github.com/SpectMercyRE/Endfield-stickers/releases)
+**[在线使用](https://spectmercyre.github.io/Endfield-stickers/)** · **[下载最新版离线包](https://github.com/SpectMercyRE/Endfield-stickers/releases/latest/download/Endfield-stickers.zip)** · [版本记录](https://github.com/SpectMercyRE/Endfield-stickers/releases)
 
 ![版式设计](layout.png)
 
@@ -36,3 +36,4 @@
 签名与摄影贴纸的提供者可在小红书按上述昵称查找。软件图标采用终末地工业工程部标志。本项目为非官方同人工具。
 
 [MIT 许可证](LICENSE) 仅适用于项目代码。内嵌游戏画面、标志、签名、贴纸等素材版权归相关权利人所有。使用或再分发前请核对各自的授权范围。
+
